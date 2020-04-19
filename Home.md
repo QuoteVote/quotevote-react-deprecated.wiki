@@ -65,7 +65,7 @@ above.
   + Pages are listed in terms of highest to lowest interactions
   
 ### User profile.
-  + Displays the activites of all the people you follow
+  + Displays the activities of all the people you follow
   
 ### Activity feed.
   + Displays your interaction score along with the activities of people you follow
@@ -97,16 +97,16 @@ Rest of git message
   * Make the adjustments needed so there is no warnings or errors.
   * Ensure you can build without any problems.  
     `npm run build`
-7. Squash your commits so there is only one.
+7. [Squash your commits](https://github.com/scoreboardinc/voxpop-React/wiki/Squashing-Commits) so there is only one.
 8. Create your pull request with a descriptive title.  
 See the deployed version on the netlify preview build. Wait for code review, feedback, or approval.
 
-  To see the preview build from Netlify, and scroll down to the bottom. Next to where it says "Deploy Preivew", it says Details. If it's still building, it'll direct you to the netlify log of the build process. Once complete it will show a green check like the example below.
+  To see the preview build from Netlify, and scroll down to the bottom. Next to where it says "Deploy preivew", it says Details. If it's still building, it'll direct you to the netlify log of the build process. Once complete it will show a green check like the example below.
 
   ![Netlify Deploy Preview](https://i.imgur.com/oPYdnvc.png)
 
 I highly suggest this reading this: [Introducing Git Flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)  
 Here's a YouTube video with a helpful video [Git Flow Explain](https://www.youtube.com/watch?v=1SXpE08hvGs)  
 Linus Torvalds may know a thing or two about good commit messages [A Good Commit Message](https://gist.github.com/matthewhudson/1475276)  
-For more information on taging read this: [Tutorial for Taging](https://dev.to/neshaz/a-tutorial-for-tagging-releases-in-git-147e)  
+For more information on tagging read this: [Tutorial for Tagging](https://dev.to/neshaz/a-tutorial-for-tagging-releases-in-git-147e)  
 Here’s information about netlify: [https://docs.netlify.com/](https://docs.netlify.com/)
