@@ -98,7 +98,8 @@ Rest of git message
   * Ensure you can build without any problems.  
     `npm run build`
 7. [Squash your commits](https://github.com/scoreboardinc/voxpop-React/wiki/Squashing-Commits) so there is only one.
-8. Create your pull request with a descriptive title.  
+8. Create your PR using pull request template.
+
 See the deployed version on the netlify preview build. Wait for code review, feedback, or approval.
 
   To see the preview build from Netlify, and scroll down to the bottom. Next to where it says "Deploy preivew", it says Details. If it's still building, it'll direct you to the netlify log of the build process. Once complete it will show a green check like the example below.
