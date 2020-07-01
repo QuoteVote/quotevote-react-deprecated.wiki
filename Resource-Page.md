@@ -1,14 +1,13 @@
 # Resource Page
 
 ***
-Here we can have a quick find resources list. we find helpful for this project
+Here we can have a quick find resources list. We find helpful for this project. If there is any material you don't have access to, please reach out in our Slack group in #front-end 
 
 ## General
 - [12 Factor App](https://12factor.net)
 
 ## Voxpop 
 - [Figma](https://www.figma.com/file/cquCXxs4RQx7wXH2xqdjt2/voxPOP-v2?node-id=1608%3A18447)
-  - If needed go on Slack to ask for access
 - [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1579587)
 - [MVP Schema](https://scoreboardinc.slack.com/files/U6S6YQNCE/F011TLF2Y23/voxpoli.vote_mvp_schema.pdf)
 
