@@ -6,6 +6,11 @@ Here we can have a quick find resources list. we find helpful for this project
 ## General
 - [12 Factor App](https://12factor.net)
 
+## Voxpop 
+- [Figma](https://www.figma.com/file/cquCXxs4RQx7wXH2xqdjt2/voxPOP-v2?node-id=1608%3A18447)
+  - If needed go on Slack to ask for access
+- [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1579587)
+
 ## React
 - [Thinking in React](https://reactjs.org/docs/thinking-in-react.html)
 
