@@ -10,6 +10,7 @@ Here we can have a quick find resources list. we find helpful for this project
 - [Figma](https://www.figma.com/file/cquCXxs4RQx7wXH2xqdjt2/voxPOP-v2?node-id=1608%3A18447)
   - If needed go on Slack to ask for access
 - [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/1579587)
+- [MVP Schema](https://scoreboardinc.slack.com/files/U6S6YQNCE/F011TLF2Y23/voxpoli.vote_mvp_schema.pdf)
 
 ## React
 - [Thinking in React](https://reactjs.org/docs/thinking-in-react.html)
