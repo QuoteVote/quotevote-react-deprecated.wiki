@@ -81,7 +81,7 @@ above.
 1. Clone the repo, this pull our dev branch. it's our default branch  
   `git clone https://github.com/scoreboardinc/voxpop-React.git`
 2. Install node_modules  
-`cd voxpop_react && npm i`
+`cd voxpop-react && npm i`
 3. Check out a new branch, with `dev-` prefix  
   `git checkout -b dev-feature`  
   for example `dev-eslint-fix`
