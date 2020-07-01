@@ -1,7 +1,7 @@
 # Resource Page
 
 ***
-Here we can have a quick find resources list. We find helpful for this project. If there is any material you don't have access to, please reach out in our Slack group in #front-end 
+Here we can have a quick find resources list. We find helpful for this project. If there is any material you don't have access to, please reach out in our Slack group in [#front-end](https://scoreboardinc.slack.com/archives/C9AT25J4B) 
 
 ## General
 - [12 Factor App](https://12factor.net)
