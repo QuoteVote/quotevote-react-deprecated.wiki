@@ -122,6 +122,4 @@ To get it started, please do the following:
 * Re-install the dependencies again via `npm run install` or `yarn install`
 * Run storybook: `npm run storybook` or `yarn storybook`
 * You can access the storybook in this url: [http://localhost:9009/](http://localhost:9009/) ![Storybook](https://storybook.js.org/docs/static/screenshot-1238fcb2cf32e5d5acd29492e1e22124-250be.png)
-* Here's a great tutorial how to create a storybook 
-   + https://www.learnstorybook.com/intro-to-storybook/react/en/get-started/
-   + https://github.com/abhiaiyer91/apollo-storybook-decorator
+* Here's a great tutorial how to create a storybook [https://www.learnstorybook.com/intro-to-storybook/react/en/get-started/](https://www.learnstorybook.com/intro-to-storybook/react/en/get-started/)
