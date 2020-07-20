@@ -2,7 +2,12 @@
 
 This will describe some front end technical docs to help our developers make maintainable, composable , and more simple code.
 
-## Git flow
+## Git
+
+I highly suggest this reading this: [Introducing Git Flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)  
+Here's a YouTube video with a helpful video [Git Flow Explain](https://www.youtube.com/watch?v=1SXpE08hvGs)  
+Linus Torvalds may know a thing or two about good commit messages [A Good Commit Message](https://gist.github.com/matthewhudson/1475276)  
+For more information on tagging read this: [Tutorial for Tagging](https://dev.to/neshaz/a-tutorial-for-tagging-releases-in-git-147e) 
 
 ## Linting
 
