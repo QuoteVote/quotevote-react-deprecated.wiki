@@ -2,6 +2,19 @@
 
 This will describe some front end technical docs to help our developers make maintainable, composable , and more simple code.
 
+## Project Management Tools
+
+### Design
+See the [Design Wiki](https://github.com/scoreboardinc/voxpop-React/wiki/Design)
+
+### Task Manager
+
+We are using Pivotal Tracker as our management
+
+### Messaging 
+
+We are using Slack to communicate
+
 ## Git
 
 I highly suggest this reading this: [Introducing Git Flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)  
