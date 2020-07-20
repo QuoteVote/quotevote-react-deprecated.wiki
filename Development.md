@@ -1,4 +1,8 @@
-## Feature Development
+# Description 
+
+This will describe some front end technical docs to help our developers make maintainable, composable , and more simple code.
+
+## Git flow
 
 ## Linting
 
