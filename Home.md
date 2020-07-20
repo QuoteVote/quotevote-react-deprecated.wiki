@@ -10,9 +10,6 @@ above.
 
 - [Requirements](#requirements)
 - [Installation](#installation)
-- [Features](#features)
-- [Feature Development](#feature-development)
-- [Pages](#pages)
 - [Contributing](#contributing)
 
 ## Requirements
@@ -47,10 +44,19 @@ above.
 4. Do your work, check UI, run tests.
 5. Make as many commits as you like. After each commit, push the branch back up to origin.
    `git push origin dev-branchName`  
-   As a note, if it's incomplete, add `[WIP]` to the git commit message first line.  
-   For example
-   `[WIP] Linting files. Linted hssbComponent`
-   Rest of git message
+   As a note, if it's incomplete, add `WIP` to the git commit message first line.
+
+   For example:
+
+   ```
+    WIP Linting files.
+
+    Lint only some files
+
+    Todo:
+      - Lint more files
+   ```
+
 6. Once you are done with your work, make sure all test still pass, and that you have linted the files.  
    `npm run lint:check`
 
@@ -58,8 +64,7 @@ above.
 - Ensure you can build without any problems.  
   `npm run build`
 
-7. [Squash your commits](https://github.com/scoreboardinc/voxpop-React/wiki/Squashing-Commits) so there is only one.
-8. Create your PR using pull request template.
+7. Create your PR using pull request template.
 
 See the deployed version on the netlify preview build. Wait for code review, feedback, or approval.
 
@@ -67,8 +72,6 @@ To see the preview build from Netlify, and scroll down to the bottom. Next to wh
 
 ![Netlify Deploy Preview](https://i.imgur.com/oPYdnvc.png)
 
-I highly suggest this reading this: [Introducing Git Flow](https://datasift.github.io/gitflow/IntroducingGitFlow.html)  
-Here's a YouTube video with a helpful video [Git Flow Explain](https://www.youtube.com/watch?v=1SXpE08hvGs)  
-Linus Torvalds may know a thing or two about good commit messages [A Good Commit Message](https://gist.github.com/matthewhudson/1475276)  
-For more information on tagging read this: [Tutorial for Tagging](https://dev.to/neshaz/a-tutorial-for-tagging-releases-in-git-147e)  
-Here’s information about netlify: [https://docs.netlify.com/](https://docs.netlify.com/)
+---
+
+Read more in our [wiki](https://github.com/scoreboardinc/voxpop-React/wikiyy)
