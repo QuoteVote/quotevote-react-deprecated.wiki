@@ -74,4 +74,4 @@ To see the preview build from Netlify, and scroll down to the bottom. Next to wh
 
 ---
 
-Read more in our [wiki](https://github.com/scoreboardinc/voxpop-React/wikiyy)
+Read more in our [wiki](https://github.com/scoreboardinc/voxpop-React/wiki)
