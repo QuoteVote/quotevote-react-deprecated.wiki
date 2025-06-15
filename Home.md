@@ -1,6 +1,6 @@
-# VoxPOP
+# Quote Vote
 
-VoxPOP was built to enable anyone, anywhere to create a forum where they can share their
+Quote Vote was built to enable anyone, anywhere to create a forum where they can share their
 knowledge and learn from others. The existing platforms all had problems, whether that
 was a system that could be gamed to exclude the people most in need of a place to have
 their voices heard, shady data collection practices, geographic limitations, or all of the
@@ -22,7 +22,7 @@ above.
 
 2. Clone the repository
 
-   `git clone https://github.com/scoreboardinc/voxpop-React.git && cd voxpop-React`
+   `git clone https://github.com/scoreboardinc/quotevote-React.git && cd quotevote-React`
 
 3) Install dependencies
 
@@ -35,9 +35,9 @@ above.
 ## Contributing
 
 1. Clone the repo, this pull our dev branch. it's our default branch  
-   `git clone https://github.com/scoreboardinc/voxpop-React.git`
+   `git clone https://github.com/QuoteVote/quotevote-React.git`
 2. Install node_modules  
-   `cd voxpop-react && npm i`
+   `cd quotevote-react && npm i`
 3. Check out a new branch, with `dev-` prefix  
    `git checkout -b dev-feature`  
    for example `dev-eslint-fix`
@@ -74,4 +74,4 @@ To see the preview build from Netlify, and scroll down to the bottom. Next to wh
 
 ---
 
-Read more in our [wiki](https://github.com/scoreboardinc/voxpop-React/wiki)
+Read more in our [wiki](https://github.com/QuoteVote/quotevote-React/wiki)
